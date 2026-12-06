@@ -1,4 +1,4 @@
-"""Automated, honest-bolded LaTeX table exporters for camera-ready conference manuscripts.
+"""
 
 Author: Zaryab Rahman
 """
