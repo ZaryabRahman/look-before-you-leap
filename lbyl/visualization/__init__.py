@@ -1,4 +1,4 @@
-"""Publication-ready Matplotlib plotting and honest auto-bolded LaTeX table exports.
+"""
 
 Author: Zaryab Rahman
 """
