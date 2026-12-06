@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "look-before-you-leap"
+version = "1.0.0"
+description = "White-Box Pre-Generation Failure Auditing and Conformal Risk-Controlled Routing for Vision-Language Models"
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [
+    { name = "Zaryab Rahman" }
+]
+license = { text = "MIT" }
+dependencies = [
+    "torch>=2.2.0",
+    "transformers>=4.49.0",
+    "accelerate>=0.30.0",
+    "bitsandbytes>=0.43.0",
+    "datasets>=2.19.0",
+    "huggingface-hub>=0.23.0",
+    "qwen-vl-utils>=0.0.8",
+    "numpy>=1.26.0",
+    "scikit-learn>=1.4.0",
+    "matplotlib>=3.8.0",
+    "Pillow>=10.2.0",
+    "tqdm>=4.66.0",
+]
+
+[tool.setuptools.packages.find]
+include = ["lbyl*"]
