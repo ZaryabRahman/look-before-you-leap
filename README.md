@@ -19,7 +19,7 @@
 
 <!-- Place a PNG export of your Fig. 1 architecture diagram at docs/architecture_overview.png -->
 <p align="center">
-  <img src="docs/architecture_overview.pdf" alt="Look Before You Leap Framework Overview" width="92%">
+  <img src="/docs/architecture_overview.pdf" alt="Look Before You Leap Framework Overview" width="92%">
 </p>
 
 ### Core Contributions
