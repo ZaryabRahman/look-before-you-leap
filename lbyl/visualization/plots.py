@@ -1,4 +1,4 @@
-"""Publication-grade figure generation (per-model 7-figure suite, cross-scale, grand 4-model).
+"""
 
 Author: Zaryab Rahman
 """
